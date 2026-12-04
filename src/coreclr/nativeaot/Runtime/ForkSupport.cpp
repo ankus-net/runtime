@@ -165,7 +165,9 @@ namespace
     ForkServiceCallback s_resetChildServices;
     ForkServiceCallback s_resumeChildServices;
     Thread* s_owner;
-    pid_t s_hostProcess;
+    // Set in the process that enabled fork support and cleared by the child fork handler, so a
+    // callback learns whether it runs in the host without asking the kernel for its process ID.
+    bool s_inHostProcess;
     uint32_t s_hostManagedDepth;
     Thread* s_inheritedFinalizer;
     bool s_hasInheritedFinalizer;
@@ -431,6 +433,7 @@ namespace
             ForkFailure("NativeAOT fork support: failed to restore child thread identity.\n");
         }
 
+        s_inHostProcess = false;
         s_finalizer.store(nullptr);
         s_acknowledged.store(0);
         s_finalizerExit.store(false);
@@ -804,7 +807,7 @@ extern "C" __attribute__((visibility("default"))) int32_t RhEnableForkSupport()
     }
 
     s_owner = caller;
-    s_hostProcess = getpid();
+    s_inHostProcess = true;
     s_state.store(ForkState::Idle);
     PrepareDormant();
     return 1;
@@ -814,7 +817,7 @@ extern "C" __attribute__((visibility("default"))) int32_t RhEnterForkHost()
 {
     ForkState state = s_state.load();
     if (state == ForkState::Disabled || state == ForkState::Registering || state == ForkState::Enabling ||
-        getpid() != s_hostProcess)
+        !s_inHostProcess)
     {
         return 1;
     }
@@ -844,7 +847,7 @@ extern "C" __attribute__((visibility("default"))) int32_t RhExitForkHost()
 {
     ForkState state = s_state.load();
     if (state == ForkState::Disabled || state == ForkState::Registering || state == ForkState::Enabling ||
-        getpid() != s_hostProcess)
+        !s_inHostProcess)
     {
         return 1;
     }
