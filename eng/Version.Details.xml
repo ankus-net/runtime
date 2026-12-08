@@ -67,10 +67,6 @@
       <Uri>https://github.com/dotnet/dotnet</Uri>
       <Sha>51df620979b7bcc466e0dfdc96115434aa5a9558</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.Helix.JobMonitor" Version="10.0.0-beta.26561.107">
-      <Uri>https://github.com/dotnet/dotnet</Uri>
-      <Sha>51df620979b7bcc466e0dfdc96115434aa5a9558</Sha>
-    </Dependency>
     <Dependency Name="Microsoft.DotNet.GenAPI" Version="10.0.0-beta.26561.107">
       <Uri>https://github.com/dotnet/dotnet</Uri>
       <Sha>51df620979b7bcc466e0dfdc96115434aa5a9558</Sha>
@@ -100,6 +96,10 @@
       <Sha>51df620979b7bcc466e0dfdc96115434aa5a9558</Sha>
     </Dependency>
     <Dependency Name="Microsoft.DotNet.Build.Tasks.Installers" Version="10.0.0-beta.26561.107">
+      <Uri>https://github.com/dotnet/dotnet</Uri>
+      <Sha>51df620979b7bcc466e0dfdc96115434aa5a9558</Sha>
+    </Dependency>
+    <Dependency Name="Microsoft.DotNet.Build.Tasks.FileCatalog" Version="10.0.0-beta.26561.107">
       <Uri>https://github.com/dotnet/dotnet</Uri>
       <Sha>51df620979b7bcc466e0dfdc96115434aa5a9558</Sha>
     </Dependency>
@@ -385,43 +385,43 @@
       <Uri>https://github.com/dotnet/dotnet</Uri>
       <Sha>51df620979b7bcc466e0dfdc96115434aa5a9558</Sha>
     </Dependency>
-    <Dependency Name="runtime.linux-arm64.Microsoft.NETCore.Runtime.Wasm.Node.Transport" Version="10.0.0-alpha.1.26554.2">
+    <Dependency Name="runtime.linux-arm64.Microsoft.NETCore.Runtime.Wasm.Node.Transport" Version="10.0.0-alpha.1.26560.2">
       <Uri>https://github.com/dotnet/node</Uri>
-      <Sha>9007f5e92457a68ee2a3a67c4a33bd480e7edb29</Sha>
+      <Sha>cd4c75ea6f5ec6dd8db50166a9c5514cc17a04b8</Sha>
     </Dependency>
-    <Dependency Name="runtime.linux-musl-arm64.Microsoft.NETCore.Runtime.Wasm.Node.Transport" Version="10.0.0-alpha.1.26554.2">
+    <Dependency Name="runtime.linux-musl-arm64.Microsoft.NETCore.Runtime.Wasm.Node.Transport" Version="10.0.0-alpha.1.26560.2">
       <Uri>https://github.com/dotnet/node</Uri>
-      <Sha>9007f5e92457a68ee2a3a67c4a33bd480e7edb29</Sha>
+      <Sha>cd4c75ea6f5ec6dd8db50166a9c5514cc17a04b8</Sha>
     </Dependency>
-    <Dependency Name="runtime.linux-x64.Microsoft.NETCore.Runtime.Wasm.Node.Transport" Version="10.0.0-alpha.1.26554.2">
+    <Dependency Name="runtime.linux-x64.Microsoft.NETCore.Runtime.Wasm.Node.Transport" Version="10.0.0-alpha.1.26560.2">
       <Uri>https://github.com/dotnet/node</Uri>
-      <Sha>9007f5e92457a68ee2a3a67c4a33bd480e7edb29</Sha>
+      <Sha>cd4c75ea6f5ec6dd8db50166a9c5514cc17a04b8</Sha>
     </Dependency>
-    <Dependency Name="runtime.linux-musl-x64.Microsoft.NETCore.Runtime.Wasm.Node.Transport" Version="10.0.0-alpha.1.26554.2">
+    <Dependency Name="runtime.linux-musl-x64.Microsoft.NETCore.Runtime.Wasm.Node.Transport" Version="10.0.0-alpha.1.26560.2">
       <Uri>https://github.com/dotnet/node</Uri>
-      <Sha>9007f5e92457a68ee2a3a67c4a33bd480e7edb29</Sha>
+      <Sha>cd4c75ea6f5ec6dd8db50166a9c5514cc17a04b8</Sha>
     </Dependency>
-    <Dependency Name="runtime.osx-arm64.Microsoft.NETCore.Runtime.Wasm.Node.Transport" Version="10.0.0-alpha.1.26554.2">
+    <Dependency Name="runtime.osx-arm64.Microsoft.NETCore.Runtime.Wasm.Node.Transport" Version="10.0.0-alpha.1.26560.2">
       <Uri>https://github.com/dotnet/node</Uri>
-      <Sha>9007f5e92457a68ee2a3a67c4a33bd480e7edb29</Sha>
+      <Sha>cd4c75ea6f5ec6dd8db50166a9c5514cc17a04b8</Sha>
     </Dependency>
-    <Dependency Name="runtime.osx-x64.Microsoft.NETCore.Runtime.Wasm.Node.Transport" Version="10.0.0-alpha.1.26554.2">
+    <Dependency Name="runtime.osx-x64.Microsoft.NETCore.Runtime.Wasm.Node.Transport" Version="10.0.0-alpha.1.26560.2">
       <Uri>https://github.com/dotnet/node</Uri>
-      <Sha>9007f5e92457a68ee2a3a67c4a33bd480e7edb29</Sha>
+      <Sha>cd4c75ea6f5ec6dd8db50166a9c5514cc17a04b8</Sha>
     </Dependency>
-    <Dependency Name="runtime.win-arm64.Microsoft.NETCore.Runtime.Wasm.Node.Transport" Version="10.0.0-alpha.1.26554.2">
+    <Dependency Name="runtime.win-arm64.Microsoft.NETCore.Runtime.Wasm.Node.Transport" Version="10.0.0-alpha.1.26560.2">
       <Uri>https://github.com/dotnet/node</Uri>
-      <Sha>9007f5e92457a68ee2a3a67c4a33bd480e7edb29</Sha>
+      <Sha>cd4c75ea6f5ec6dd8db50166a9c5514cc17a04b8</Sha>
     </Dependency>
-    <Dependency Name="runtime.win-x64.Microsoft.NETCore.Runtime.Wasm.Node.Transport" Version="10.0.0-alpha.1.26554.2">
+    <Dependency Name="runtime.win-x64.Microsoft.NETCore.Runtime.Wasm.Node.Transport" Version="10.0.0-alpha.1.26560.2">
       <Uri>https://github.com/dotnet/node</Uri>
-      <Sha>9007f5e92457a68ee2a3a67c4a33bd480e7edb29</Sha>
+      <Sha>cd4c75ea6f5ec6dd8db50166a9c5514cc17a04b8</Sha>
     </Dependency>
     <Dependency Name="Microsoft.NET.HostModel.TestData" Version="10.0.0-beta.26554.2">
       <Uri>https://github.com/dotnet/runtime-assets</Uri>
       <Sha>e313eab87dacb89342dea95fafc13ff50c0c8be9</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.Build.Tasks.FileCatalog" Version="10.0.0-beta.26561.107">
+    <Dependency Name="Microsoft.DotNet.Helix.JobMonitor" Version="10.0.0-beta.26561.107">
       <Uri>https://github.com/dotnet/dotnet</Uri>
       <Sha>51df620979b7bcc466e0dfdc96115434aa5a9558</Sha>
     </Dependency>
